@@ -1,1 +1,1 @@
-wyd here? go back! [![back](./images/dog-relax.gif)](./index.md)
+wyd here? go back! [![back](./images/back-arrow.png)](./index.md)
